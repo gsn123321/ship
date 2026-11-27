@@ -6,10 +6,10 @@ int main() {
 
     SpaceShip::printFleetSummary();
 
-    SpaceShip ship1("Falcon", 200.0);
-    SpaceShip ship2("Voyager", 300.0);
+    SpaceShip ship1("Biba", 200.0);
+    SpaceShip ship2("Boba", 300.0);
 
-    const SpaceShip flagship("Dreadnought-X", 450.0);
+    const SpaceShip flagship("Gordey", 450.0);
 
     std::cout << "Ships information:\n\n";
 
