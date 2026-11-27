@@ -38,6 +38,4 @@ int main() {
     std::cout << "\nAfter block:\n";
 
     SpaceShip::printFleetSummary();
-
-    return 0;
 }
